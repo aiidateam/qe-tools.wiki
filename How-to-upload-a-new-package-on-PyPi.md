@@ -22,6 +22,13 @@ Only once
     repository=https://testpypi.python.org/pypi
     username=gio.piz
   ```
+
+If there are strange errors (with PyOpenSSL, ``alert internal error``, ``ContextualVersionConfict idna``, ...), one possible solution (tested on Ubuntu) is to run 
+```
+pip install --upgrade pyopenssl
+pip install --upgrade requests
+```
+
 Commits and tags in the code
 ----------------------------
 - First, update ``__version__`` in the code
