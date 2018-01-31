@@ -24,7 +24,8 @@ Only once
   ```
 
 Troubleshooting
-+++++++++++++++
+---------------
+
 If there are strange errors (with PyOpenSSL, ``alert internal error``, ``ContextualVersionConfict idna``, ...), one possible solution (tested on Ubuntu) is to run 
 ```
 pip install --upgrade pyopenssl
