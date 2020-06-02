@@ -46,7 +46,7 @@ Update pip
 ----------
 1. clear the ``build/``, ``dist`` and ``qe_tools.egg-info`` folders
 
-2. ``git pull``, then check out the tag to be sure of the version we are at: ``
+2. ``git pull``, then check out the tag to be sure of the version we are at: `git checkout vX.Y.Z`
 
 3. ``python setup.py sdist bdist_wheel --universal``
 
